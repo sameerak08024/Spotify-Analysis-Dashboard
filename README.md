@@ -118,3 +118,4 @@ Visualizes streaming distribution across release years to explore historical pat
 - **Data-Driven Decision Support:** Provides an interactive way to explore streaming data that can support music industry research, content analysis, and artist performance evaluation.
 
 ### Preview of Dashboard
+https://github.com/sameerak08024/Spotify-Analysis-Dashboard/blob/main/Dashboard%20Snapshot.png
